@@ -1,0 +1,10 @@
+# Dependências do Node
+node_modules/
+
+# Pastas de build e distribuição
+dev/
+dist/
+
+# Arquivos temporários e logs
+*.log
+.DS_Store
